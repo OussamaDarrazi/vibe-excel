@@ -1,0 +1,25 @@
+[project]
+name = "vibe-excel"
+description = ""
+readme = "README.md"
+version = "0.1.0"
+authors = [
+    {name = "Oussama DARRAZI"},
+]
+dependencies = [
+    "openpyxl",
+    "click",
+    "langchain",
+    "langgraph",
+    "click_spinner"
+]
+
+[project.optional-dependencies]
+ollama = [
+    "langchain-ollama"
+    ]
+
+[project.scripts]
+vibexl = "vibexl.cli:main"
+
+[authors]
